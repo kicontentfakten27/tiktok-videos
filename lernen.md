@@ -1,27 +1,32 @@
 # Was die KI lernt
 
-Stand: 30.12.2026. Bewertbare Videos (älter als 2 Tage): 1. Follower: 1.
+Stand: 01.01.2027. Bewertbare Videos (älter als 2 Tage): 3, davon nur 003 mit nennenswerter Reichweite. Follower: 3.
 
 ## Kennzahlen
-| Nr. | Alter | Länge | Aufrufe | Ø Sehdauer | bis Ende | Likes | Komm. | Geteilt | Gespeichert |
-|---|---|---|---|---|---|---|---|---|---|
-| 001 | knapp 3 Tage | 28,8 s | 2 | 12,5 s | 0 % | 0 | 2 (1 davon eigene Antwort) | 0 | 0 |
-| 002 | knapp 2 Tage, noch nicht bewerten | 30,0 s | 0 (laut Anzeige) | 9,9 s | 0 % | 0 | 0 | 0 | 0 |
+| Nr. | Alter | Länge | Aufrufe | Ø Sehdauer | nach 1 / 3 / 6 / 10 s | bis Ende | Likes | Komm. | Geteilt | Gespeichert |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 001 | 4,5 Tage | 28,8 s | 2 | 12,5 s | 82 / 59 / 35 / 29 % | 0 % | 0 | 2 (1 davon eigene Antwort) | 0 | 0 |
+| 002 | 4 Tage | 30,0 s | 0 (laut Anzeige) | 7,6 s | 75 / 75 / 50 / 25 % | 0 % | 0 | 0 | 0 | 0 |
+| 003 | 2 Tage | 28,0 s | 1.327 | 1,5 s | 27 / 8 / 3 / 2 % | 0,5 % | 36 | 0 | 0 | 1 |
+
+001 und 002 hatten nur eine Handvoll Zuschauer: Ihre Prozente sind nicht mit 003 vergleichbar.
 
 ## Was wirkt
-Noch keine Aussage möglich.
+Noch keine sichere Aussage (unter 6 bewertbare Videos).
 
 ## Was nicht wirkt
-Noch keine Aussage möglich.
+Noch keine sichere Aussage.
 
-## Vermutungen (winzige Datenmenge)
-- Einstieg entscheidet: 001 nach 3 s noch 59 %, nach 6 s 35 %. 002 (KI stellt sich vor) nach 3 s 100 %, nach 9 s 33 %.
-- Verlust liegt vor allem in den ersten 10 Sekunden, also beim Einstieg und beim ersten Fakt.
-- Hauptproblem ist bisher die Reichweite: Beide Videos wurden kaum ausgespielt. Beobachten, ob das so bleibt.
+## Vermutungen
+- 003 wurde als erstes breit gezeigt. Mögliche Gründe: Datumsbezug, Silvester-Hashtag oder Zufall.
+- Größtes Problem ist jetzt die erste Sekunde: 73 % waren bei 003 sofort weg, 92 % nach 3 Sekunden. Der Einstieg war ein fast stehendes Bild mit viel Text.
+- Trotz vieler Likes kein Kommentar: Die Schlussfrage sehen fast nur die 0,5 %, die bis zum Ende bleiben.
 
 ## Laufendes Experiment
-- 003: Einstieg ist direkt der stärkste Fakt („Dieser Tag fiel aus“) statt der Ankündigung „3 Fakten“. Selbstvorstellung mit Oktopus und Aufbau bleiben. Passt außerdem zum Datum.
-- Vergleichen mit 002: Anteil nach 3, 6 und 10 Sekunden, Ø Sehdauer.
+- 004: Im Einstieg bewegt sich ab Bild 1 alles, mit laufendem Zähler. Die Selbstvorstellung kommt erst danach. Länge bleibt bei 28 s.
+- Vergleichen mit 003: Anteil nach 1 und 3 Sekunden, Ø Sehdauer. Achtung: 004 ist ein anderes Format (Freitags-Update).
+- Nächste Idee, falls 1. Sekunde besser wird: gleiche Bewegung bei einem Faktenvideo. Falls nicht: kürzeres Video (15 bis 18 s) mit nur einem Fakt.
+- Im nächsten Freitags-Update das Ergebnis von 004 zeigen.
 
 ## Themenwünsche
 Noch keine.
